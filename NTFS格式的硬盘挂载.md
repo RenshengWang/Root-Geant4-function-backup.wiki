@@ -1,1 +1,5 @@
-[NTFS格式的硬盘挂载](https://github.com/RenshengWang/Root-Geant4-function-backup/wiki/Linux#ntfs%E6%A0%BC%E5%BC%8F%E7%9A%84%E7%A1%AC%E7%9B%98%E6%8C%82%E8%BD%BD)
+有一些版本的Linux并不能自动挂载NFTS格式的硬盘，这时，你必须手动挂载：.
+
+*     Ntfs-3g is asked
+*     mount -t ntfs-3g /dev/sdb /mnt/ntfs
+*     umount /mnt/ntfs
