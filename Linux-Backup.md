@@ -14,6 +14,33 @@ sshfs username@IP:/path_to_folder /path_to_holder
 1. 在windows下，选择一个文件夹-属性->共享->高级共享->共享此文件夹->权限（根据需求选择权限，一般自己用，就选择完全控制就好，这样在linux下可以读、写了）
 1. Linux下，主文件夹->connect to server-> smb://IP address->Connect。填写windows的用户名和密码就可以啦。
 
+### shell脚本的一些注意事项
+1. 在Linux的shell脚本里，$(shell command)可以直接调用shell里的命令;
+1. Makefile里可以直接调用shell环境下的环境变量
+
+### 合并eps或是pdf格式的文件
+for pdf
+1. `pdftk a.pdf b.pdf cat output out.pdf`
+2. `a.pdf b.pdf, these two files can be merged into out.pdf`
+
+for ps 
+1. `gs –SDEVICE = pswrite –s OutputFile = out.ps in1.eps in2.eps…`
+
+### 文件的压缩与解压缩
+解压缩： `tar zxvf fileName.tar.tgz`
+压缩：  ` tar zcvf filename.tar.tgz filename`
+
+### 在ubuntu下查询、安装库
+1，查询：sudo apt-cache search ***
+2，安装：sudo apt-get install ***
+
+
+
+
+
+
+
+
 
 
 
