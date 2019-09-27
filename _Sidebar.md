@@ -1,7 +1,7 @@
 [[Home]]
 
 - Linux
-   - [Use GitHub](How-to-use-GitHub)
+   - [NTFS格式的硬盘挂载](NTFS格式的硬盘挂载)
    - [Add new classes](How-to-add-new-classes)
    - [[Install packages|How-to-install-packages]]
    - [Use quickViewer](How-to-use-quickViewer)
